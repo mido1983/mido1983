@@ -21,19 +21,23 @@
 | Mobile | Android and iOS applications |
 | Intelligent automation | AI-assisted workflows, data processing and business automation |
 
-## Technology
+## Technology & engineering capabilities
 
-**Web & backend**
+| Domain | Technologies |
+| --- | --- |
+| Languages | `TypeScript` · `JavaScript` · `Python` · `PHP` · `Dart` · `SQL` |
+| Frontend | `Next.js` · `React` · `HTML5` · `CSS3` · `Tailwind CSS` · `shadcn/ui` |
+| Backend & APIs | `Node.js` · `Express` · `NestJS` · `REST` · `GraphQL` · `Zod` |
+| CMS & commerce | `Payload CMS` · Custom commerce extensions · Payment integrations |
+| SQL databases | `PostgreSQL` · `MySQL` · `SQLite` · `Prisma` |
+| NoSQL & caching | Document-oriented data models · Key-value storage · `Redis` (where appropriate) |
+| Mobile | `Flutter` · `Dart` · `React Native` · `Expo` · Android |
+| AI & data | AI agents · LLM integration · Python automation · Data processing · Computer vision |
+| Infrastructure | `Git` · `GitHub` · `GitHub Actions` · `Vercel` · `Neon` · `Linux` · `Docker` |
+| Quality & security | Automated testing · CI/CD · API security · Access control · Audit logging |
+| Additional experience | `PHP` · `WordPress` plugin development · `WooCommerce` integrations |
 
-`TypeScript` · `Next.js` · `React` · `Node.js` · `Payload CMS` · `Tailwind CSS`
-
-**Mobile & data**
-
-`Flutter` · `Dart` · `Python` · `PostgreSQL`
-
-**Infrastructure**
-
-`GitHub` · `Vercel` · `Neon` · `Linux` · `Docker`
+**Core direction:** TypeScript / Node.js, Next.js, Payload CMS, PostgreSQL, Flutter and Python. Other technologies are selected according to project requirements; legacy platform experience is not a commitment to use those platforms in new projects.
 
 ## Engineering philosophy
 
